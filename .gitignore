@@ -3,5 +3,8 @@ dist
 coverage
 # Keep environment variables out of version control
 .env
+prisma/dev.db
+prisma/seed.js
+prisma/seed.js.map
 
 /src/generated/prisma
