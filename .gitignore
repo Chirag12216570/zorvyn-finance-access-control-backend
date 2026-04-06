@@ -6,5 +6,6 @@ coverage
 prisma/dev.db
 prisma/seed.js
 prisma/seed.js.map
+*.zip
 
 /src/generated/prisma
